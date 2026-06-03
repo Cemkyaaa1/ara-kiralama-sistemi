@@ -1,0 +1,7 @@
+{
+  "typeCheckingMode": "off",
+  "extraPaths": [
+    ".",
+    "ui"
+  ]
+}
